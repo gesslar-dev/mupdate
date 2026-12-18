@@ -9,8 +9,8 @@ on:
 jobs:
   Release:
     # Closing a PR without merging it also fires this event.
-    if: github.event.pull_request.merged == true && github.repository_owner == 'gesslar'
-    runs-on: ubuntu-latest
+    if: github.event.pull_request.merged == true && github.repository_owner == 'gesslar-dev'
+    runs-on: [self-hosted, ubuntu]
     permissions:
       contents: write
 
